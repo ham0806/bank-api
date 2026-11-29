@@ -136,4 +136,6 @@ domain  ← application が利用する。外側へは依存しない
 
 - [要件](docs/requirements.md)
 - [学習ノート](docs/learning-notes.md)
+- [アーキテクチャ学習カタログ](docs/architecture/README.md)
+- [制約カード](docs/architecture/nfr-cards.md)
 - [ADR一覧](docs/adr/)
